@@ -54,3 +54,7 @@ path = "src/hash_maps/main.rs"
 [[bin]]
 name = "cast"
 path = "src/cast/main.rs"
+
+[[bin]]
+name = "match"
+path = "src/match/main.rs"
